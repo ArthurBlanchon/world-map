@@ -1,7 +1,7 @@
 {
   "name": "World map",
   "widgetId": "@arthurblanchon/world-map",
-  "url": "https://arthurblanchon.github.io/world-map/v0.2.1/",
+  "url": "https://arthurblanchon.github.io/world-map/v0.2.2/",
   "published": true,
   "accessLevel": "read table",
   "columns": [
@@ -23,15 +23,15 @@
       "url": "https://github.com/ArthurBlanchon"
     }
   ],
-  "lastUpdatedAt": "2026-11-15T07:32:24.954Z",
+  "lastUpdatedAt": "2026-11-28T15:47:27.899Z",
   "gristWidgetSdk": {
     "schema": 1,
     "channel": "release",
-    "version": "0.2.1",
+    "version": "0.2.2",
     "repository": "https://github.com/ArthurBlanchon/world-map",
     "license": "MIT",
-    "sdk": "0.6.2",
-    "createGristWidget": "0.6.2",
-    "demo": "https://arthurblanchon.github.io/world-map/v0.2.1/demo/"
+    "sdk": "0.8.0",
+    "createGristWidget": "0.8.0",
+    "demo": "https://arthurblanchon.github.io/world-map/v0.2.2/demo/"
   }
 }
